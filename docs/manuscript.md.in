@@ -1,0 +1,49 @@
+# running4ever
+
+## Force-referenced event timing
+
+The study includes {{contacts}} complete contacts. The held-out scoring windows contain {{n}} reference strikes. The network missed {{missed}} contacts. Its mean absolute ground contact time (GCT) error on matched contacts was {{network_mae}} ms.
+
+{{comparison}}
+
+Timing errors use matched contacts and are reported in milliseconds. Event F1 also accounts for missed and extra detections. Estimates use marker trajectories. These comparisons do not measure RGB video accuracy.
+
+## Training and agreement
+
+The best validation epoch was {{epoch}} with a loss of {{loss}}.
+
+![Training and validation losses and contact errors by speed](figures/training.png)
+
+{{error}}
+
+Bias, RMSE and agreement limits are in milliseconds. Cadence error is in steps per minute.
+
+![Paired measurements and differences](figures/agreement.png)
+
+## Participant estimates
+
+Participant mean absolute GCT errors and bootstrap intervals are in milliseconds.
+
+{{ci}}
+
+The mean paired difference between network and rule-based errors was {{paired}}.
+
+{{people}}
+
+![Participant comparison and sampling experiments](figures/comparison.png)
+
+## Sampling frequency
+
+{{sampling}}
+
+## Feature ablation
+
+{{ablation}}
+
+## Sensitivity checks
+
+{{sensitivity}}
+
+![Example of merged contacts](figures/failure.png)
+
+Source data from [Fukuchi et al., version 5](https://doi.org/10.6084/m9.figshare.4543435.v5), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Tables and figures summarize derived events and model estimates.

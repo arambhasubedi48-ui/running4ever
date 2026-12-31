@@ -1,0 +1,27 @@
+[theme]
+base = "light"
+primaryColor = "#2457D6"
+backgroundColor = "#F8F9FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#17191C"
+borderColor = "#E3E6EA"
+dataframeHeaderBackgroundColor = "#F3F4F6"
+font = "sans-serif"
+baseRadius = "0.4rem"
+buttonRadius = "0.375rem"
+showWidgetBorder = true
+showSidebarBorder = true
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F8F9FA"
+textColor = "#17191C"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+headless = true
+address = "127.0.0.1"

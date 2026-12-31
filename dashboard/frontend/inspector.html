@@ -1,0 +1,128 @@
+<section data-r4-inspector aria-label="Gait inspector">
+  <div class="workspace">
+    <div class="trace">
+      <div class="row trace-toolbar">
+        <h2>Vertical ground reaction force</h2>
+        <div class="actions">
+          <button
+            type="button"
+            id="in"
+            aria-label="Zoom in"
+            title="Zoom in"
+          ></button>
+          <button
+            type="button"
+            id="out"
+            aria-label="Zoom out"
+            title="Zoom out"
+          ></button>
+          <button type="button" id="all" title="Reset to complete recording">
+            Full trial
+          </button>
+          <button
+            type="button"
+            id="save"
+            aria-label="Download plot as SVG"
+            title="Download plot as SVG"
+          ></button>
+        </div>
+      </div>
+      <div class="legend">
+        <span><i class="line"></i>Force (N)</span>
+        <span><i class="strike"></i>Foot strike</span>
+        <span><i class="off"></i>Toe-off</span>
+        <span><i class="threshold"></i><span id="level"></span></span>
+        <label><input id="showRaw" type="checkbox" />Raw</label>
+      </div>
+      <div id="plotbox">
+        <svg
+          id="plot"
+          role="group"
+          aria-label="Vertical force by time and contact timeline"
+          tabindex="0"
+          xmlns="http://www.w3.org/2000/svg"
+        ></svg>
+        <div id="tip" hidden></div>
+      </div>
+      <div class="plot-hint">
+        <span>Drag to zoom · Shift + drag to pan</span><span id="range"></span>
+      </div>
+    </div>
+    <aside aria-label="Selected contact">
+      <div class="row inspector-title">
+        <h2>Step inspector</h2>
+        <div class="actions">
+          <button
+            type="button"
+            id="prev"
+            title="Previous step (←)"
+            aria-label="Previous step"
+          ></button>
+          <button
+            type="button"
+            id="next"
+            title="Next step (→)"
+            aria-label="Next step"
+          ></button>
+        </div>
+      </div>
+      <div id="identity" aria-live="polite"></div>
+      <dl id="detail"></dl>
+      <div id="estimates">
+        <div class="row method">
+          <label for="method">Estimate</label
+          ><select id="method" aria-label="Prediction method">
+            <option value="network">Neural network</option>
+            <option value="rules">Rules</option>
+            <option value="position">Position</option>
+          </select>
+        </div>
+        <dl id="prediction"></dl>
+      </div>
+      <p id="notScored" hidden></p>
+    </aside>
+  </div>
+  <div class="events">
+    <div class="row table-heading">
+      <div class="row table-title">
+        <h2>Gait events</h2>
+        <span id="count"></span>
+      </div>
+      <div class="filters">
+        <select id="side" aria-label="Filter by inferred foot">
+          <option value="">Both feet</option>
+          <option value="L">Left foot</option>
+          <option value="R">Right foot</option>
+        </select>
+        <label class="search"
+          ><svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10" cy="10" r="7" />
+            <path d="m15 15 6 6" />
+          </svg>
+          <input
+            type="search"
+            aria-label="Find step number"
+            id="search"
+            placeholder="Find step"
+            inputmode="numeric"
+          />
+        </label>
+      </div>
+    </div>
+    <div class="scroll" tabindex="0" aria-label="Gait event table">
+      <table aria-label="Complete reference steps">
+        <thead>
+          <tr></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="row footer">
+      <span id="paging"></span>
+      <div class="actions">
+        <button type="button" id="back">Previous</button
+        ><button type="button" id="more">Next</button>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,16 @@
+{
+  "paths": {"raw":"data/raw","processed":"data/processed","results":"reports/results","models":"models"},
+  "seed": 2718,
+  "validation_count": 7, "test_count": 8,
+  "force": {"cutoff_hz": 30, "on": 20, "off": 20, "min_contact": 0.08, "min_flight": 0.025},
+  "force_offset_s": 0.0, "sync_check_min": 0.5,
+  "movement": {"cutoff_hz":12, "max_gap_s":0.1},
+  "position": {"threshold":0.020},
+  "rules": {"sensitivity":1.0},
+  "network": {"hidden": [64,32], "radius": 1, "stride": 3, "threshold": 0.5, "epochs": 20, "patience": 4, "batch_size": 512, "learning_rate": 0.002, "l2": 0.0001},
+  "match": {"tolerance":0.10, "miss_cost":1.0,"false_cost":1.0},
+  "guard_s":0.5,
+  "bootstrap_replicates":5000,
+  "target_hz":[15,30,60,120],
+  "noise_sd_m":0.005, "gap_frames":6, "alternative_thresholds_n":[10,30]
+}

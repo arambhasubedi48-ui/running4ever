@@ -1,0 +1,29 @@
+@page {
+  size: A4;
+  margin: 19mm 18mm 19mm;
+  @top-left { content: "running4ever     /     METHODS & RESULTS"; font: 700 8pt Arial; color: #2457d6; letter-spacing: 1pt; }
+  @top-right { content: "RUNNING BIOMECHANICS"; font: 8pt Arial; color: #505964; }
+  @bottom-left { content: "Marker trajectories · Treadmill force reference"; font: 8pt Arial; color: #505964; }
+  @bottom-right { content: counter(page) "    /    " counter(pages); font: 8pt Arial; color: #505964; }
+}
+body {color:#22262d; font: 10.2pt/1.36 "Segoe UI",Arial,sans-serif; margin:0 auto; max-width: 174mm;}
+h1,h2,h3 {font-weight:650; line-height:1.12; break-after:avoid;}
+h1 {font-size:26pt; letter-spacing:-.85pt; margin: 0 0 14pt;}
+h2 {font-size:18pt; letter-spacing:-.35pt; margin: 0 0 9pt;}
+h3 {font-size:12.5pt; margin:14pt 0 6pt; color:#2457d6;}
+p,li {margin: 5pt 0 8pt;}
+strong {color:#17191c;}
+a {color:#2457d6; text-decoration:none;}
+hr {break-before:page; visibility:hidden; height:0; margin:0; border:0;}
+img {width:100%; break-inside:avoid; display:block; margin:12pt 0 3pt;}
+p:has(img) {break-after:avoid;}
+p:has(img)+p {font-size:9pt; color:#505964;}
+ul,ol {padding-left:16pt;}
+table {border-collapse:collapse; font-size:9.2pt; width:100%; margin:9pt 0 13pt; break-inside:avoid; font-variant-numeric:tabular-nums;}
+th,td {padding:3pt; text-align:right; border-bottom:.5pt solid #dfe3e8;}
+th:first-child,td:first-child {text-align:left;}
+th {color:#fff; background:#22262d; font-size:8.8pt;}
+tr:nth-child(even) {background:#f3f5f8;}
+blockquote {border-left: 3pt solid #2457d6; background:#f3f5f8; padding:7pt 10pt; margin:11pt 0;}
+code {font-size:9pt;}
+@media screen {body {padding:22px;} hr {margin:26pt 0; visibility:visible; border-top:1pt solid #e3e6ea;}}

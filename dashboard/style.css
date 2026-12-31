@@ -1,0 +1,538 @@
+/* Streamlit host. Only named containers, accessible roles and stable test IDs. */
+.stApp,
+.stMain,
+[data-testid="stHeader"] {
+  background: var(--r4-bg);
+  color: var(--r4-ink);
+  font: 14px/1.45 var(--r4-font);
+  font-variant-numeric: tabular-nums;
+}
+.stMainBlockContainer {
+  max-width: 1580px;
+  padding: 16px clamp(20px, 2.25vw, 40px) 48px;
+}
+.stMain [data-testid="stVerticalBlock"] {
+  gap: var(--r4-gap);
+}
+.stMain h1,
+.stMain h2,
+.stMain h3,
+.stMain h4,
+.stMain p,
+.stSidebar p,
+.stMain label,
+.stSidebar label {
+  font-family: var(--r4-font);
+  color: inherit;
+}
+.stMain h1 {
+  font-size: 24px;
+  font-weight: 640;
+  letter-spacing: -0.85px;
+  line-height: 1.3;
+  padding: 0;
+}
+.stMain h2 {
+  font-size: 19px;
+  font-weight: 625;
+  letter-spacing: -0.4px;
+}
+.stMain h3 {
+  font-size: 16px;
+  font-weight: 610;
+  letter-spacing: -0.3px;
+  line-height: 1.4;
+  padding: 0;
+}
+.stMain p,
+.stSidebar p {
+  font-size: 14px;
+  line-height: 1.45;
+}
+.stMain [data-testid="stCaptionContainer"],
+.stSidebar [data-testid="stCaptionContainer"],
+.stApp [data-testid="stWidgetLabel"] {
+  color: var(--r4-muted);
+  opacity: 1;
+}
+.stMain [data-testid="stCaptionContainer"] p,
+.stApp [data-testid="stWidgetLabel"] p {
+  font-size: 13px;
+}
+.stMain .st-key-pageHead {
+  gap: 4px;
+}
+.scope,
+.eyebrow {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--r4-muted);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.st-key-quickExport button {
+  min-height: 34px;
+  height: 34px;
+  padding: 0 12px;
+}
+.stApp button[kind="secondary"],
+.stApp button[kind="secondaryFormSubmit"],
+.stApp .react-aria-ComboBox [role="group"],
+.stApp [data-testid="stExpander"] details {
+  background: var(--r4-surface);
+  border-color: var(--r4-border);
+  color: var(--r4-ink);
+  border-radius: var(--r4-control);
+}
+.stApp button[kind="secondary"]:hover,
+.stApp .react-aria-ComboBox [role="group"]:hover {
+  border-color: var(--r4-accent);
+  color: var(--r4-accent);
+}
+.stApp button:focus-visible,
+.stApp .react-aria-ComboBox:focus-within {
+  outline: 2px solid var(--r4-accent);
+  outline-offset: 2px;
+}
+.stApp button p {
+  font-weight: 500;
+  font-size: 13px;
+}
+.stApp .react-aria-ComboBox [role="group"] {
+  font-size: 13px;
+  font-family: var(--r4-font);
+  min-height: 36px;
+}
+.stApp .react-aria-ComboBox svg {
+  fill: var(--r4-muted);
+}
+.stApp [data-testid="stExpander"] summary {
+  color: var(--r4-ink);
+}
+.stMain [data-testid="stVerticalBlockBorderWrapper"] {
+  border-color: var(--r4-border);
+}
+.stMain [data-testid="stVerticalBlock"][data-border="true"],
+.stMain .st-key-measurements,
+.stMain [data-testid="stPlotlyChart"] {
+  background: var(--r4-surface);
+  border: 1px solid var(--r4-border);
+  border-radius: var(--r4-radius);
+}
+.stMain [data-testid="stPlotlyChart"] {
+  outline: 1px solid var(--r4-border);
+  border: 0;
+  /* Plotly retains its previous SVG width for a frame during a sidebar resize. */
+  max-width: 100%;
+  overflow: clip;
+}
+.stMain .st-key-measurements {
+  padding: 14px 0;
+  gap: 0;
+}
+.st-key-measurements [data-testid="stHorizontalBlock"] {
+  gap: 0;
+}
+.st-key-measurements [data-testid="stColumn"] {
+  padding: 0 var(--r4-panel);
+}
+.st-key-measurements [data-testid="stColumn"] + [data-testid="stColumn"] {
+  border-left: 1px solid var(--r4-border);
+}
+.stApp [data-testid="stMetricValue"] {
+  font-size: 25px;
+  color: var(--r4-ink);
+  font-weight: 580;
+  letter-spacing: -0.85px;
+  line-height: 1.3;
+}
+.stApp [data-testid="stMetricValue"] > div {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.stApp [data-testid="stMetricLabel"] p {
+  color: var(--r4-muted);
+  font-size: 13px;
+  font-weight: 445;
+}
+.stApp [data-testid="stMetricLabel"] {
+  min-height: 23px;
+  height: auto;
+}
+.stApp [data-testid="stSidebar"] {
+  border-right: 1px solid var(--r4-border);
+  background: var(--r4-surface);
+  color: var(--r4-ink);
+}
+.stSidebar [data-testid="stSidebarHeader"] {
+  height: 0;
+  padding: 0;
+  position: relative;
+  z-index: 2;
+  top: 32px;
+  right: 8px;
+}
+.stSidebar [data-testid="stSidebarUserContent"] {
+  padding: 0 12px 20px;
+}
+.stSidebar [data-testid="stVerticalBlock"] {
+  gap: 9px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font: 680 21px/1 var(--r4-font);
+  letter-spacing: -1.25px;
+  color: var(--r4-ink);
+  padding: 16px 6px 8px;
+}
+.four {
+  color: var(--r4-accent);
+}
+.st-key-navigation [role="radiogroup"] {
+  gap: 2px;
+  align-items: stretch;
+  width: 100%;
+}
+.st-key-navigation [role="radiogroup"] label {
+  min-height: 34px;
+  width: 100%;
+  margin: 0;
+  border-radius: 6px;
+  color: var(--r4-muted);
+  padding: 7px 10px;
+  position: relative;
+  transition: background var(--r4-speed);
+}
+.st-key-navigation [role="radiogroup"] label:hover {
+  background: var(--r4-soft);
+  color: var(--r4-ink);
+}
+.st-key-navigation [role="radiogroup"] label:has(input:checked) {
+  background: var(--r4-wash);
+  color: var(--r4-accent);
+}
+.st-key-navigation [role="radiogroup"] label:has(input:focus-visible) {
+  outline: 2px solid var(--r4-accent);
+}
+.st-key-navigation
+  [data-testid="stRadioOption"]
+  > div
+  > div:first-child:not([data-testid]) {
+  display: none;
+}
+.st-key-navigation [role="radiogroup"] label p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  line-height: 20px;
+  font-weight: 475;
+  letter-spacing: -0.13px;
+}
+.st-key-navigation [role="radiogroup"] label:has(input:checked) p {
+  font-weight: 600;
+}
+.st-key-navigation [role="radiogroup"] label [role="img"] {
+  font-size: 19px;
+}
+.st-key-navigation
+  [role="radiogroup"]
+  > :is(:nth-child(1), :nth-child(3), :nth-child(7), :nth-child(9))
+  label {
+  margin-top: 30px;
+}
+.st-key-navigation [role="radiogroup"] > :nth-child(1) label::before {
+  content: "Workspace";
+}
+.st-key-navigation [role="radiogroup"] > :nth-child(3) label::before {
+  content: "Analysis";
+}
+.st-key-navigation [role="radiogroup"] > :nth-child(7) label::before {
+  content: "Research";
+}
+.st-key-navigation [role="radiogroup"] > :nth-child(9) label::before {
+  content: "Resources";
+}
+.st-key-navigation label::before,
+.picker-label {
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--r4-muted);
+  letter-spacing: 0.8px;
+}
+.st-key-navigation label::before {
+  position: absolute;
+  left: 10px;
+  top: -23px;
+  pointer-events: none;
+}
+.picker-label {
+  margin: 6px 6px 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--r4-border);
+}
+.stSidebar [data-testid="stSelectbox"] {
+  padding: 0 4px;
+}
+.stSidebar [data-testid="stWidgetLabel"] {
+  min-height: 0;
+  margin-bottom: 3px;
+}
+.stSidebar .react-aria-ComboBox [role="group"] {
+  background: var(--r4-bg);
+  font-size: 12px;
+}
+.source-note {
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--r4-muted);
+  margin: 6px 6px 0;
+  padding: 12px 4px;
+  border-top: 1px solid var(--r4-border);
+}
+.source-note strong {
+  display: block;
+  color: var(--r4-ink);
+  font-size: 13px;
+  font-weight: 570;
+}
+.stApp a {
+  color: var(--r4-accent);
+  text-underline-offset: 2px;
+}
+.stApp [data-testid="stMarkdownContainer"] hr {
+  margin: 4px 0;
+  border-color: var(--r4-border);
+}
+@media (max-width: 1100px) {
+  .stMainBlockContainer {
+    padding-inline: 16px;
+  }
+  .st-key-measurements [data-testid="stColumn"] {
+    padding: 0 12px;
+  }
+  .stApp [data-testid="stMetricValue"] {
+    font-size: 22px;
+  }
+}
+@media (max-width: 760px) {
+  .stMainBlockContainer {
+    padding: 54px 12px 32px;
+  }
+  .st-key-measurements [data-testid="stColumn"] {
+    min-width: 50%;
+    flex: 1 1 50%;
+    padding: 6px 12px;
+  }
+  .stMain .st-key-measurements {
+    padding: 4px 0;
+  }
+  .st-key-measurements [data-testid="stColumn"]:nth-child(odd) {
+    border-left: 0;
+  }
+  .st-key-measurements [data-testid="stHorizontalBlock"] {
+    flex-wrap: wrap;
+  }
+  .stMain h1 {
+    font-size: 22px;
+  }
+  .stSidebar input,
+  .stMain input {
+    font-size: 16px;
+  }
+  .scope {
+    white-space: normal;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stApp * {
+    transition-duration: 0s;
+    scroll-behavior: auto;
+  }
+}
+
+.stApp [data-testid="stHeader"] {
+  height: 0;
+  background: transparent;
+}
+.stSidebar [data-testid="stSidebarContent"] {
+  padding-inline: 0;
+}
+.brand:before {
+  content: "";
+  height: 26px;
+  width: 26px;
+  background: var(--r4-accent);
+  clip-path: polygon(
+    0 72%,
+    53% 8%,
+    72% 8%,
+    31% 55%,
+    55% 55%,
+    70% 27%,
+    91% 27%,
+    77% 55%,
+    100% 55%,
+    92% 72%,
+    70% 72%,
+    59% 96%,
+    39% 96%,
+    50% 72%
+  );
+}
+.stApp [data-testid="stMetricValue"] p {
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: 1.25;
+  letter-spacing: inherit;
+}
+.st-key-navigation [role="radiogroup"] label p {
+  white-space: nowrap;
+}
+
+/* Keep the title and toolbar on one baseline. The mode marker is non-visual. */
+.stMain [data-testid="stElementContainer"]:has(.r4-mode) {
+  display: none;
+}
+.stMain .st-key-moduleTitle .stHeading {
+  margin-block: 0;
+}
+.stMain .st-key-moduleTitle [data-testid="stElementContainer"] {
+  min-height: 32px;
+}
+.stMain .st-key-moduleTitle h1 {
+  padding: 0;
+  margin: 0;
+}
+.stApp [data-testid="stSidebarCollapseButton"] [data-testid="stIconMaterial"],
+.stApp [data-testid="stSidebarCollapseButton"] button,
+.stApp [data-testid="stExpandSidebarButton"],
+.stApp [data-testid="stExpandSidebarButton"] button,
+.stApp [data-testid="stExpandSidebarButton"] [data-testid="stIconMaterial"] {
+  color: var(--r4-muted);
+  background: var(--r4-bg);
+}
+.stApp .react-aria-ComboBox [role="group"] input,
+.stApp .react-aria-ComboBox button {
+  background: transparent;
+  color: var(--r4-ink);
+  font: 14px var(--r4-font);
+}
+.stApp .react-aria-ComboBox [role="group"] {
+  min-height: 36px;
+  height: 36px;
+}
+[role="listbox"][data-rac],
+[role="listbox"][data-rac] [role="option"] {
+  background-color: var(--r4-surface);
+  color: var(--r4-ink);
+  font: 14px var(--r4-font);
+}
+[role="listbox"][data-rac]
+  [role="option"]:is(:hover, [data-focused], [aria-selected="true"]) {
+  background-color: var(--r4-wash);
+  color: var(--r4-accent);
+}
+.stMain
+  [data-testid="stVerticalBlock"]:has(
+    > [data-testid="stElementContainer"] > .stHeading
+  ) {
+  border-color: var(--r4-border);
+}
+.stApp [data-testid="stMarkdownContainer"] :is(h1, h2, h3, h4, li, td, th) {
+  color: inherit;
+}
+.stApp [data-testid="stMarkdownContainer"] code {
+  color: var(--r4-ink);
+  background: var(--r4-soft);
+}
+.stMain [data-testid="stAlert"] p {
+  color: var(--r4-ink);
+}
+.stMain [role="radiogroup"] [data-testid="stMarkdownContainer"] p,
+.stMain [data-testid="stCheckbox"] [data-testid="stMarkdownContainer"] p,
+.stMain [data-testid="stSlider"] [data-testid="stSliderTickBar"] p {
+  color: var(--r4-ink);
+}
+/* A fragment acknowledgement updates the Python selection without replacing
+   the live plot. Keep Streamlit's loading feedback on full page changes. */
+.stMain:not(:has(.st-key-pageHead [data-stale="true"]))
+  .st-key-gait_inspector[data-stale="true"] {
+  opacity: 1;
+}
+.stApp [data-testid="stSlider"] [data-testid="stSliderThumbValue"] p {
+  color: var(--r4-accent);
+}
+.stApp [data-testid="stSidebarCollapseButton"] button {
+  background: transparent;
+}
+.stApp [data-testid="stSidebarCollapseButton"] button [data-testid="stIconMaterial"] {
+  color:var(--r4-muted);
+  background:transparent;
+}
+:root:has(.r4-mode[data-mode="dark"])
+  .stMain
+  [data-testid="stAlert"]
+  [role="alert"] {
+  background: var(--r4-soft);
+}
+/* Native data grids draw their own fixed light theme. Limit display conversion to neutral UI tables. */
+:root:has(.r4-mode[data-mode="dark"]) [data-testid="stDataFrame"] canvas {
+  filter: invert(0.92) hue-rotate(180deg);
+}
+/* The original 480p demo has an opaque 22px credit strip. Its credit is printed below the player. */
+.st-key-rgbDemo video {
+  clip-path: inset(4.59% 0 0);
+}
+/* Account for letterboxing of the bundled 854 by 480 demonstration. */
+.st-key-rgbDemo video:fullscreen {
+  clip-path: inset(max(4.59%, 50% - 25.52vw) 0 0);
+}
+
+/* Shrink unit glyphs while keeping the complete accessible metric string. */
+@font-face {
+  font-family: "Measurement units";
+  src: local("Segoe UI"), local("Helvetica Neue"), local("Arial");
+  size-adjust: 68%;
+  unicode-range: U+0041-005A, U+0061-007A, U+002F, U+00B7, U+0025;
+  font-weight: 100 900;
+}
+.stApp .st-key-measurements [data-testid="stMetricValue"] p {
+  font-family: "Measurement units", var(--r4-font);
+  letter-spacing: -0.45px;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+@media (max-width: 990px) {
+  .stMainBlockContainer {
+    padding-top: 56px;
+  }
+  .stMain .st-key-pageHead [data-testid="stHorizontalBlock"] {
+    gap: 6px;
+  }
+  .stMain
+    .st-key-pageHead
+    [data-testid="stLayoutWrapper"]:has(> .st-key-moduleTitle) {
+    min-width: 90px;
+  }
+}
+@media (max-width: 600px) {
+  .stMain
+    .st-key-pageHead
+    [data-testid="stLayoutWrapper"]:has(> .st-key-moduleTitle) {
+    flex: 1 1 100%;
+  }
+  .stMain .st-key-pageHead [data-testid="stHorizontalBlock"] {
+    row-gap: 8px;
+    align-items: center;
+  }
+  .stMain .st-key-pageHead [data-testid="stHeadingWithActionElements"] h1 {
+    line-height: 1.25;
+  }
+  .stApp .react-aria-ComboBox [role="group"] input {
+    font-size: 16px;
+  }
+}

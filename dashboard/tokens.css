@@ -1,0 +1,55 @@
+:root {
+  --r4-bg: #f8f9fa;
+  --r4-surface: #fff;
+  --r4-soft: #f2f4f7;
+  --r4-ink: #17191c;
+  --r4-muted: #586270;
+  --r4-border: #dfe4ea;
+  --r4-accent: #2457d6;
+  --r4-wash: #eaf0ff;
+  --r4-rail: #dae2ed;
+  --r4-ref: #223043;
+  --r4-teal: #08766d;
+  --r4-amber: #a45a06;
+  --r4-warn: #955705;
+  --r4-danger: #c03535;
+  --r4-ok: #147d55;
+  --r4-font: "Inter", "Segoe UI", system-ui, sans-serif;
+  --r4-mono: "Cascadia Mono", "SFMono-Regular", Consolas, monospace;
+  --r4-xs: 4px;
+  --r4-sm: 8px;
+  --r4-md: 12px;
+  --r4-gap: 16px;
+  --r4-panel: 20px;
+  --r4-edge: 24px;
+  --r4-lg: 32px;
+  --r4-xl: 48px;
+  --r4-control: 6px;
+  --r4-radius: 9px;
+  --r4-dialog: 12px;
+  --r4-shadow: 0 6px 20px rgb(14 27 52 / 10%);
+  --r4-speed: 100ms;
+}
+:root:has(.r4-mode[data-mode="dark"]) {
+  color-scheme: dark;
+  --r4-bg: #101113;
+  --r4-surface: #16181b;
+  --r4-soft: #202329;
+  --r4-ink: #eceef1;
+  --r4-muted: #afb6c2;
+  --r4-border: #30353d;
+  --r4-accent: #91b0ff;
+  --r4-wash: #1e2e50;
+  --r4-rail: #35445a;
+  --r4-ref: #d8e1ef;
+  --r4-teal: #58c7b7;
+  --r4-amber: #f1b060;
+  --r4-warn: #fbbe72;
+  --r4-danger: #ff9999;
+  --r4-ok: #67d0a2;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --r4-speed: 0ms;
+  }
+}
